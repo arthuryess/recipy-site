@@ -16,3 +16,5 @@ Create the public repository `arthuryess/recipy-site`, commit these files and pu
 ## Updates
 
 Edit the HTML/CSS, review both themes on phone and desktop, then commit and push. Keep the effective date accurate when the policy changes, and keep the App Store Connect URLs (Support URL, Marketing URL, Privacy Policy URL) consistent with these published pages. Do not store private app source, keys or user records here.
+
+The "Baking Recipes" title uses a small subset of Great Vibes (`fonts/great-vibes-brand.woff2`), the same font as the app, under the SIL Open Font License (https://openfontlicense.org).
